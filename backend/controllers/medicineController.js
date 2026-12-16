@@ -1,5 +1,5 @@
 
-const Medicine = require("../models/Medicine");
+const Medicine = require("../models/Medicine")
 
 // ADD MEDICINE
 const addMedicine = async (req, res) => {

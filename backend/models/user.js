@@ -1,5 +1,5 @@
 
-const mongoose = require("mongoose");
+const mongoose = require("../models/user")
 
 const userSchema = new mongoose.Schema(
     {
