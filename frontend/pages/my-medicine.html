@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Medicines | MediReminder</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">✚</div>
+            <div>
+                <h2>MediReminder</h2>
+                <span>Smart Healthcare</span>
+            </div>
+        </div>
+
+        <p class="sidebar-label">MAIN MENU</p>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-link">⌂ Dashboard</a>
+            <a href="my-medicine.html" class="nav-link active">▣ My Medicines</a>
+            <a href="add-medicine.html" class="nav-link">＋ Add Medicine</a>
+            <a href="schedule.html" class="nav-link">◷ Schedule</a>
+            <a href="history.html" class="nav-link">▤ History</a>
+            <a href="notifications.html" class="nav-link">♧ Notifications</a>
+            <a href="profile.html" class="nav-link">◎ My Profile</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button id="logoutBtn" class="logout-btn">↪ Logout</button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>My Medicines</h2>
+                <p>Manage and track all your medicines</p>
+            </div>
+            <div class="topbar-right">
+                <a href="notifications.html" class="notification-btn">♧</a>
+                <a href="profile.html" class="user-avatar">U</a>
+            </div>
+        </header>
+
+        <section class="welcome-banner">
+            <div class="welcome-content">
+                <span class="banner-tag">MEDICINE MANAGEMENT</span>
+                <h1>Your Health, Your Medicines</h1>
+                <p>Keep all your medicines organized and never miss a dose.</p>
+                <a href="add-medicine.html" class="banner-button">
+                    + Add New Medicine
+                </a>
+            </div>
+            <div class="banner-art">💊</div>
+        </section>
+
+        <section class="content-card">
+            <div class="card-heading">
+                <div>
+                    <h2>Medicine List</h2>
+                    <p>All your added medicines are listed here.</p>
+                </div>
+            </div>
+
+            <div class="medicine-search-area">
+                <input
+                    type="text"
+                    id="searchMedicine"
+                    class="search-input"
+                    placeholder="Search medicine by name..."
+                >
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Medicine Name</th>
+                            <th>Dosage</th>
+                            <th>Frequency</th>
+                            <th>Reminder Times</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="medicineTable">
+                        <tr>
+                            <td colspan="6">Loading medicines...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="content-card medicine-tip">
+            <div class="tip-icon">💜</div>
+            <div>
+                <h3>Stay Consistent, Stay Healthy</h3>
+                <p>Take your medicines according to your prescribed schedule.</p>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/my-medicine.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediReminder - Notifications</title>
+    <link rel="stylesheet" href="../css/notifications.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">✚</div>
+            <div>
+                <h2>MediReminder</h2>
+                <span>Smart Healthcare</span>
+            </div>
+        </div>
+
+        <div class="nav-label">MAIN MENU</div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-link">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="medicine.html" class="nav-link">
+                <span>💊</span> My Medicines
+            </a>
+
+            <a href="add-medicine.html" class="nav-link">
+                <span>＋</span> Add Medicine
+            </a>
+
+            <a href="schedule.html" class="nav-link">
+                <span>▤</span> Schedule
+            </a>
+
+            <a href="history.html" class="nav-link">
+                <span>◷</span> History
+            </a>
+
+            <a href="notifications.html" class="nav-link active">
+                <span>♧</span> Notifications
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="health-tip">
+                <span class="tip-icon">💜</span>
+                <h3>Stay Healthy!</h3>
+                <p>Small steps every day lead to a healthier life.</p>
+            </div>
+
+            <a href="login.html" class="logout-link">
+                <span>↪</span> Logout
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="top-header">
+            <div>
+                <p class="breadcrumb">Pages / Notifications</p>
+                <h1>Notifications</h1>
+                <p class="header-subtitle">
+                    Stay updated with your medicine reminders.
+                </p>
+            </div>
+
+            <div class="header-profile">
+                <div class="profile-avatar">M</div>
+                <div>
+                    <strong>MediReminder</strong>
+                    <span>Health Dashboard</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Welcome Banner -->
+        <section class="notification-banner">
+            <div>
+                <span class="banner-tag">YOUR HEALTH MATTERS</span>
+                <h2>Never miss a dose again!</h2>
+                <p>
+                    Enable notifications and receive timely reminders
+                    for your medicines.
+                </p>
+            </div>
+
+            <div class="banner-illustration">🔔</div>
+        </section>
+
+        <!-- Permission Section -->
+        <section class="permission-card">
+            <div class="section-heading">
+                <div class="heading-icon">🔔</div>
+                <div>
+                    <h2>Browser Notifications</h2>
+                    <p>Manage your medicine notification permission.</p>
+                </div>
+            </div>
+
+            <div class="permission-content">
+                <div class="permission-info">
+                    <span class="status-dot"></span>
+                    <p id="permissionStatus">
+                        Notification permission not checked.
+                    </p>
+                </div>
+
+                <button id="enableNotifications" class="enable-btn">
+                    Enable Notifications
+                </button>
+            </div>
+        </section>
+
+        <!-- Upcoming Reminders -->
+        <section class="reminder-card">
+            <div class="reminder-heading">
+                <div>
+                    <span class="small-label">MEDICINE TRACKER</span>
+                    <h2>Upcoming Reminders</h2>
+                    <p>Keep track of your upcoming medicine doses.</p>
+                </div>
+
+                <div class="reminder-icon">💊</div>
+            </div>
+
+            <div id="reminderList" class="reminder-list">
+                <p class="loading-text">Loading reminders...</p>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            <p>© 2026 MediReminder. Take care of your health 💜</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="../js/notifications.js"></script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediReminder - My Medicines</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">✚</div>
+                <div>
+                    <h2>MediReminder</h2>
+                    <span>SMART HEALTHCARE</span>
+                </div>
+            </div>
+
+            <div class="sidebar-label">MAIN MENU</div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="nav-link">
+                    <span class="nav-icon">⌂</span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="medicine.html" class="nav-link active">
+                    <span class="nav-icon">▤</span>
+                    <span>My Medicine</span>
+                </a>
+
+                <a href="add-medicine.html" class="nav-link">
+                    <span class="nav-icon">＋</span>
+                    <span>Add Medicine</span>
+                </a>
+
+                <a href="schedule.html" class="nav-link">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedule</span>
+                </a>
+
+                <a href="history.html" class="nav-link">
+                    <span class="nav-icon">◷</span>
+                    <span>Medicine History</span>
+                </a>
+
+                <a href="notifications.html" class="nav-link">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="profile.html" class="nav-link">
+                    <span class="nav-icon">♙</span>
+                    <span>My Profile</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="support-card">
+                    <div class="support-icon">♡</div>
+                    <h3>Stay Healthy!</h3>
+                    <p>Manage your medicines and maintain your daily health routine.</p>
+                </div>
+
+                <button id="logoutBtn" class="logout-btn">
+                    <span>↪</span> Logout
+                </button>
+
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div class="page-heading">
+                    <span class="eyebrow">MEDICINE MANAGEMENT</span>
+                    <h1>My Medicines</h1>
+                    <p>View and manage your medicines in one place.</p>
+                </div>
+
+                <div class="topbar-right">
+
+                    <a href="notifications.html" class="notification-btn">
+                        ♧
+                        <span class="notification-dot"></span>
+                    </a>
+
+                    <a href="add-medicine.html" class="add-button">
+                        + Add Medicine
+                    </a>
+
+                </div>
+
+            </header>
+
+            <!-- Welcome Banner -->
+            <section class="welcome-banner">
+
+                <div class="welcome-content">
+                    <span class="banner-tag">✦ YOUR MEDICINE COLLECTION</span>
+
+                    <h2>Organise your medicines,<br>simplify your routine.</h2>
+
+                    <p>
+                        Keep track of your medicines, dosage and reminder timings
+                        with MediReminder.
+                    </p>
+
+                    <a href="add-medicine.html" class="banner-button">
+                        + Add New Medicine
+                    </a>
+                </div>
+
+                <div class="banner-art" aria-hidden="true">
+                    <div class="art-circle circle-one"></div>
+                    <div class="art-circle circle-two"></div>
+                    <div class="medicine-illustration">✚</div>
+                    <div class="art-pill pill-one"></div>
+                    <div class="art-pill pill-two"></div>
+                </div>
+
+            </section>
+
+            <!-- Medicine List -->
+            <section class="content-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="eyebrow">YOUR COLLECTION</span>
+                        <h2>Medicine List</h2>
+                    </div>
+                </div>
+
+                <!-- Search -->
+                <div class="medicine-search-area">
+
+                    <div class="search-wrapper">
+                        <span class="search-icon">⌕</span>
+
+                        <input type="text" id="searchMedicine" placeholder="Search medicine by name..."
+                            class="search-input">
+                    </div>
+
+                </div>
+
+                <!-- Medicine Table -->
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Medicine Name</th>
+                                <th>Dosage</th>
+                                <th>Frequency</th>
+                                <th>Reminder Times</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="medicineTable">
+
+                            <tr>
+                                <td colspan="6">Loading medicines...</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p id="message"></p>
+
+            </section>
+
+            <!-- Bottom Information -->
+            <section class="content-card medicine-tip">
+
+                <div class="tip-icon">♡</div>
+
+                <div>
+                    <h3>Health Reminder</h3>
+                    <p>
+                        Always follow the dosage and schedule prescribed
+                        by your healthcare professional.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- Footer -->
+            <footer class="dashboard-footer">
+                <p>© 2026 MediReminder · Your Health, Our Priority ♡</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/my-medicine.js"></script>
+
+</body>
+
+</html>

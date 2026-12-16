@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediReminder - Smart Healthcare Dashboard</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✚</div>
+            <div>
+                <h2>MediReminder</h2>
+                <span>SMART HEALTHCARE</span>
+            </div>
+        </div>
+
+        <div class="sidebar-label">MAIN MENU</div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-link active">
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="medicine.html" class="nav-link">
+                <span class="nav-icon">▤</span>
+                <span>My Medicines</span>
+            </a>
+
+            <a href="add-medicine.html" class="nav-link">
+                <span class="nav-icon">＋</span>
+                <span>Add Medicine</span>
+            </a>
+
+            <a href="schedule.html" class="nav-link">
+                <span class="nav-icon">▦</span>
+                <span>Schedule</span>
+            </a>
+
+            <a href="history.html" class="nav-link">
+                <span class="nav-icon">◷</span>
+                <span>Medicine History</span>
+            </a>
+
+            <a href="notifications.html" class="nav-link">
+                <span class="nav-icon">♧</span>
+                <span>Notifications</span>
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <span class="nav-icon">♙</span>
+                <span>My Profile</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="support-card">
+                <div class="support-icon">♡</div>
+                <h3>Stay Healthy!</h3>
+                <p>Small steps every day lead to a healthier life.</p>
+            </div>
+
+            <button id="logoutBtn" class="logout-btn">
+                <span>↪</span> Logout
+            </button>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="page-heading">
+                <span class="eyebrow">YOUR HEALTH, YOUR PRIORITY</span>
+                <h1>Dashboard</h1>
+                <p>Welcome back! Stay healthy and take care.</p>
+            </div>
+
+            <div class="topbar-right">
+                <a href="notifications.html" class="notification-btn" title="Notifications">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="user-info">
+                    <div class="user-avatar">♙</div>
+                    <div class="user-details">
+                        <strong id="userName">User</strong>
+                        <span>Welcome back</span>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+        <!-- Welcome Banner -->
+        <section class="welcome-banner">
+            <div class="welcome-content">
+                <span class="banner-tag">✦ YOUR DAILY HEALTH COMPANION</span>
+                <h2>Take care of yourself,<br>one dose at a time.</h2>
+                <p>Keep your medicines organised and never miss your health routine.</p>
+
+                <a href="add-medicine.html" class="banner-button">
+                    + Add New Medicine
+                </a>
+            </div>
+
+            <div class="banner-art" aria-hidden="true">
+                <div class="art-circle circle-one"></div>
+                <div class="art-circle circle-two"></div>
+                <div class="medicine-illustration">✚</div>
+                <div class="art-pill pill-one"></div>
+                <div class="art-pill pill-two"></div>
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="section-block">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">AT A GLANCE</span>
+                    <h2>Your Health Overview</h2>
+                </div>
+                <span class="today-label">● Live Overview</span>
+            </div>
+
+            <div class="stats-container">
+
+                <div class="stat-card stat-purple">
+                    <div class="stat-top">
+                        <span class="stat-icon">▤</span>
+                        <span class="stat-caption">MEDICINES</span>
+                    </div>
+                    <h2 id="totalMedicines">0</h2>
+                    <p>Total Medicines</p>
+                    <div class="stat-decoration"></div>
+                </div>
+
+                <div class="stat-card stat-teal">
+                    <div class="stat-top">
+                        <span class="stat-icon">◷</span>
+                        <span class="stat-caption">TODAY</span>
+                    </div>
+                    <h2 id="todayDoses">0</h2>
+                    <p>Today's Doses</p>
+                    <div class="stat-decoration"></div>
+                </div>
+
+                <div class="stat-card stat-green">
+                    <div class="stat-top">
+                        <span class="stat-icon">✓</span>
+                        <span class="stat-caption">COMPLETED</span>
+                    </div>
+                    <h2 id="takenDoses">0</h2>
+                    <p>Doses Taken</p>
+                    <div class="stat-decoration"></div>
+                </div>
+
+                <div class="stat-card stat-orange">
+                    <div class="stat-top">
+                        <span class="stat-icon">!</span>
+                        <span class="stat-caption">MISSED</span>
+                    </div>
+                    <h2 id="missedDoses">0</h2>
+                    <p>Missed Doses</p>
+                    <div class="stat-decoration"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Dashboard Content Grid -->
+        <div class="dashboard-grid">
+
+            <!-- Upcoming Reminders -->
+            <section class="content-card reminders-card">
+                <div class="card-heading">
+                    <div>
+                        <span class="eyebrow">STAY ON TRACK</span>
+                        <h2>Upcoming Reminders</h2>
+                    </div>
+
+                    <a href="schedule.html" class="view-all-link">View Schedule →</a>
+                </div>
+
+                <div id="reminderList" class="reminder-list">
+                    <p class="loading-message">Loading reminders...</p>
+                </div>
+            </section>
+
+            <!-- Quick Actions -->
+            <section class="content-card actions-card">
+                <div class="card-heading">
+                    <div>
+                        <span class="eyebrow">SHORTCUTS</span>
+                        <h2>Quick Actions</h2>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+
+                    <a href="add-medicine.html" class="action-item">
+                        <span class="action-icon purple-icon">＋</span>
+                        <span class="action-text">
+                            <strong>Add New Medicine</strong>
+                            <small>Add a medicine to your routine</small>
+                        </span>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                    <a href="medicine.html" class="action-item">
+                        <span class="action-icon teal-icon">▤</span>
+                        <span class="action-text">
+                            <strong>View Medicines</strong>
+                            <small>Manage your medicines</small>
+                        </span>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                    <a href="schedule.html" class="action-item">
+                        <span class="action-icon blue-icon">▦</span>
+                        <span class="action-text">
+                            <strong>View Schedule</strong>
+                            <small>Check your dose timings</small>
+                        </span>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                    <a href="history.html" class="action-item">
+                        <span class="action-icon green-icon">◷</span>
+                        <span class="action-text">
+                            <strong>Medicine History</strong>
+                            <small>Review your dose records</small>
+                        </span>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <p>© 2026 MediReminder · Your Health, Our Priority ♡</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/dashboard.js"></script>
+
+</body>
+</html>

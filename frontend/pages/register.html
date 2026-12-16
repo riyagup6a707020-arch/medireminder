@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediReminder - Register</title>
+    <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body>
+
+    <div class="auth-container">
+        <div class="auth-card">
+
+            <h1>💊 MediReminder</h1>
+            <p class="subtitle">Your Health, Our Priority</p>
+
+            <h2>Create Account</h2>
+            <p>Register to manage your medicines</p>
+
+            <form id="registerForm">
+
+                <label>Full Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter your full name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" id="password"
+                    placeholder="Create password (minimum 6 characters)"
+                    minlength="6" required>
+
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword"
+                    placeholder="Confirm your password" required>
+
+                <button type="submit">Create Account</button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <p class="register-link">
+                Already have an account?
+                <a href="login.html">Login Now</a>
+            </p>
+
+        </div>
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/auth.js"></script>
+
+</body>
+</html>

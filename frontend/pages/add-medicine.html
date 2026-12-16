@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediReminder - Add Medicine</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✚</div>
+            <div>
+                <h2>MediReminder</h2>
+                <span>SMART HEALTHCARE</span>
+            </div>
+        </div>
+
+        <div class="sidebar-label">MAIN MENU</div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="nav-link">
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="medicine.html" class="nav-link">
+                <span class="nav-icon">▤</span>
+                <span>My Medicines</span>
+            </a>
+
+            <a href="add-medicine.html" class="nav-link active">
+                <span class="nav-icon">＋</span>
+                <span>Add Medicine</span>
+            </a>
+
+            <a href="schedule.html" class="nav-link">
+                <span class="nav-icon">▦</span>
+                <span>Schedule</span>
+            </a>
+
+            <a href="history.html" class="nav-link">
+                <span class="nav-icon">◷</span>
+                <span>Medicine History</span>
+            </a>
+
+            <a href="notifications.html" class="nav-link">
+                <span class="nav-icon">♧</span>
+                <span>Notifications</span>
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <span class="nav-icon">♙</span>
+                <span>My Profile</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="support-card">
+                <div class="support-icon">♡</div>
+                <h3>Stay Healthy!</h3>
+                <p>Build a healthy routine by taking your medicines on time.</p>
+            </div>
+
+            <button id="logoutBtn" class="logout-btn">
+                <span>↪</span> Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="page-heading">
+                <span class="eyebrow">MEDICINE MANAGEMENT</span>
+                <h1>Add New Medicine</h1>
+                <p>Enter your medicine details and set your daily reminders.</p>
+            </div>
+
+            <div class="topbar-right">
+
+                <a href="notifications.html" class="notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <a href="medicine.html" class="add-button">
+                    View Medicines
+                </a>
+
+            </div>
+
+        </header>
+
+        <!-- Banner -->
+        <section class="welcome-banner">
+
+            <div class="welcome-content">
+
+                <span class="banner-tag">✦ PERSONAL HEALTHCARE</span>
+
+                <h2>Take control of<br>your medicine routine.</h2>
+
+                <p>
+                    Add your medicines, dosage and reminder timings
+                    to stay consistent with your health routine.
+                </p>
+
+                <a href="medicine.html" class="banner-button">
+                    View My Medicines →
+                </a>
+
+            </div>
+
+            <div class="banner-art" aria-hidden="true">
+                <div class="art-circle circle-one"></div>
+                <div class="art-circle circle-two"></div>
+                <div class="medicine-illustration">✚</div>
+                <div class="art-pill pill-one"></div>
+                <div class="art-pill pill-two"></div>
+            </div>
+
+        </section>
+
+        <!-- Form Section -->
+        <section class="content-card">
+
+            <div class="card-heading">
+                <div>
+                    <span class="eyebrow">MEDICINE DETAILS</span>
+                    <h2>Medicine Information</h2>
+                    <p>Fill in the details below to add a new medicine.</p>
+                </div>
+            </div>
+
+            <form id="medicineForm" class="medicine-form">
+
+                <div class="form-section-title">
+                    <span>01</span>
+                    Basic Information
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="name">Medicine Name *</label>
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="e.g. Paracetamol"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dosage">Dosage *</label>
+                        <input
+                            type="text"
+                            id="dosage"
+                            placeholder="e.g. 500 mg"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="frequency">Frequency *</label>
+                        <select id="frequency" required>
+                            <option value="">Select Frequency</option>
+                            <option value="Once a day">Once a day</option>
+                            <option value="Twice a day">Twice a day</option>
+                            <option value="Three times a day">Three times a day</option>
+                            <option value="As needed">As needed</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-section-title">
+                    <span>02</span>
+                    Medicine Duration
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="startDate">Start Date *</label>
+                        <input type="date" id="startDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="endDate">End Date *</label>
+                        <input type="date" id="endDate" required>
+                    </div>
+
+                </div>
+
+                <div class="form-section-title">
+                    <span>03</span>
+                    Reminder Settings
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group full-width">
+                        <label for="reminderTimes">Reminder Times *</label>
+
+                        <input
+                            type="text"
+                            id="reminderTimes"
+                            placeholder="09:00, 21:00"
+                            required
+                        >
+
+                        <small>
+                            Enter time in 24-hour format, separated by commas.
+                            Example: 09:00, 14:00, 21:00
+                        </small>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="instructions">Instructions</label>
+
+                        <textarea
+                            id="instructions"
+                            rows="4"
+                            placeholder="e.g. Take after food"
+                        ></textarea>
+                    </div>
+
+                </div>
+
+                <div class="form-actions">
+
+                    <a href="medicine.html" class="cancel-button">
+                        Cancel
+                    </a>
+
+                    <button type="submit" class="save-medicine-btn">
+                        ✚ Save Medicine
+                    </button>
+
+                </div>
+
+                <p id="message"></p>
+
+            </form>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            <p>© 2026 MediReminder · Your Health, Our Priority ♡</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/medicines.js"></script>
+
+</body>
+</html>

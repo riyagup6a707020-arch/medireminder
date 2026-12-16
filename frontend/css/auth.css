@@ -1,0 +1,219 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #10182f, #172b49, #253b65);
+    color: #ffffff;
+}
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 42px 38px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.17);
+    border-radius: 25px;
+    backdrop-filter: blur(18px);
+    box-shadow: 0 25px 65px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 2;
+    animation: cardEntry 0.7s ease;
+}
+
+.brand-logo {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #16c5b2, #7867db);
+    font-size: 35px;
+    box-shadow: 0 10px 25px rgba(22, 197, 178, 0.25);
+}
+
+.auth-card h1 {
+    text-align: center;
+    font-size: 29px;
+    letter-spacing: 0.5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #66daca;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 7px;
+    font-weight: 700;
+}
+
+.welcome-section {
+    margin: 32px 0 25px;
+}
+
+.welcome-tag {
+    color: #65dcca;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome-section h2 {
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.welcome-section p {
+    color: #b7c5d9;
+    font-size: 13px;
+}
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #e5edf7;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.17);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input::placeholder {
+    color: #a6b3c7;
+}
+
+.form-group input:focus {
+    border-color: #36d4c1;
+    box-shadow: 0 0 0 3px rgba(54, 212, 193, 0.13);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #12bda9, #6e65d7);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(22, 197, 178, 0.25);
+}
+
+#message {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 13px;
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 25px;
+    color: #c2cddd;
+    font-size: 13px;
+}
+
+.register-link a {
+    color: #5ce0d0;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+.auth-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    margin-top: 28px;
+    padding-top: 20px;
+    text-align: center;
+    color: #aabbd0;
+    font-size: 12px;
+}
+
+.auth-footer span {
+    color: #58ddca;
+    margin-right: 5px;
+}
+
+.auth-decoration {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(2px);
+    opacity: 0.35;
+}
+
+.decoration-one {
+    width: 280px;
+    height: 280px;
+    background: #16c5b2;
+    top: -90px;
+    left: -80px;
+}
+
+.decoration-two {
+    width: 330px;
+    height: 330px;
+    background: #7867db;
+    bottom: -130px;
+    right: -100px;
+}
+
+@keyframes cardEntry {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 32px 23px;
+    }
+
+    .welcome-section h2 {
+        font-size: 22px;
+    }
+}

@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediReminder - Medicine History</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✚</div>
+            <div>
+                <h2>MediReminder</h2>
+                <span>SMART HEALTHCARE</span>
+            </div>
+        </div>
+
+        <div class="sidebar-label">MAIN MENU</div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="nav-link">
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="medicine.html" class="nav-link">
+                <span class="nav-icon">▤</span>
+                <span>My Medicines</span>
+            </a>
+
+            <a href="add-medicine.html" class="nav-link">
+                <span class="nav-icon">＋</span>
+                <span>Add Medicine</span>
+            </a>
+
+            <a href="schedule.html" class="nav-link">
+                <span class="nav-icon">▦</span>
+                <span>Schedule</span>
+            </a>
+
+            <a href="history.html" class="nav-link active">
+                <span class="nav-icon">◷</span>
+                <span>Medicine History</span>
+            </a>
+
+            <a href="notifications.html" class="nav-link">
+                <span class="nav-icon">♧</span>
+                <span>Notifications</span>
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <span class="nav-icon">♙</span>
+                <span>My Profile</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="support-card">
+                <div class="support-icon">♡</div>
+                <h3>Stay Healthy!</h3>
+                <p>Track your medicine intake and maintain a healthy routine.</p>
+            </div>
+
+            <button id="logoutBtn" class="logout-btn">
+                <span>↪</span> Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <div class="page-heading">
+                <span class="eyebrow">HEALTH ACTIVITY</span>
+                <h1>Medicine History</h1>
+                <p>Review your medicine intake and track your progress.</p>
+            </div>
+
+            <div class="topbar-right">
+
+                <a href="notifications.html" class="notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <a href="medicine.html" class="add-button">
+                    My Medicines
+                </a>
+
+            </div>
+
+        </header>
+
+        <!-- Banner -->
+        <section class="welcome-banner">
+
+            <div class="welcome-content">
+
+                <span class="banner-tag">✦ YOUR HEALTH JOURNEY</span>
+
+                <h2>Small steps today,<br>healthier tomorrow.</h2>
+
+                <p>
+                    Keep track of taken, missed and pending doses.
+                    Every step helps you build a better health routine.
+                </p>
+
+                <a href="schedule.html" class="banner-button">
+                    View Schedule →
+                </a>
+
+            </div>
+
+            <div class="banner-art" aria-hidden="true">
+                <div class="art-circle circle-one"></div>
+                <div class="art-circle circle-two"></div>
+                <div class="medicine-illustration">✓</div>
+                <div class="art-pill pill-one"></div>
+                <div class="art-pill pill-two"></div>
+            </div>
+
+        </section>
+
+        <!-- History Records -->
+        <section class="content-card">
+
+            <div class="card-heading">
+                <div>
+                    <span class="eyebrow">DOSE TRACKER</span>
+                    <h2>Dose Records</h2>
+                    <p>Check and filter your medicine history.</p>
+                </div>
+            </div>
+
+            <!-- Filter -->
+            <div class="history-filter">
+
+                <div class="filter-group">
+                    <label for="statusFilter">Filter by Status</label>
+
+                    <select id="statusFilter">
+                        <option value="">All Records</option>
+                        <option value="Taken">Taken</option>
+                        <option value="Missed">Missed</option>
+                        <option value="Pending">Pending</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div id="historyMessage"></div>
+
+            <!-- Table -->
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Medicine</th>
+                            <th>Dosage</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="historyTable">
+                        <tr>
+                            <td colspan="6">Loading history...</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Bottom Information -->
+        <section class="content-card medicine-tip">
+
+            <div class="tip-icon">♡</div>
+
+            <div>
+                <h3>Consistency Is Important</h3>
+                <p>
+                    Follow your healthcare professional's prescribed
+                    medicine schedule. Do not change your dosage yourself.
+                </p>
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            <p>© 2026 MediReminder · Your Health, Our Priority ♡</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/history.js"></script>
+
+</body>
+</html>

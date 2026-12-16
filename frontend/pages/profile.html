@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediReminder - My Profile</title>
+
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✚</div>
+            <div>
+                <h2>MediReminder</h2>
+                <span>Smart Healthcare</span>
+            </div>
+        </div>
+
+        <div class="nav-label">MAIN MENU</div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="nav-link">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="medicine.html" class="nav-link">
+                <span>💊</span> My Medicines
+            </a>
+
+            <a href="add-medicine.html" class="nav-link">
+                <span>＋</span> Add Medicine
+            </a>
+
+            <a href="schedule.html" class="nav-link">
+                <span>▤</span> Schedule
+            </a>
+
+            <a href="history.html" class="nav-link">
+                <span>◷</span> History
+            </a>
+
+            <a href="notifications.html" class="nav-link">
+                <span>♧</span> Notifications
+            </a>
+
+            <a href="profile.html" class="nav-link active">
+                <span>👤</span> My Profile
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="health-tip">
+                <span class="tip-icon">💜</span>
+                <h3>Stay Healthy!</h3>
+                <p>Take care of yourself. Your health is your priority.</p>
+            </div>
+
+            <button id="logoutBtn" class="logout-link">
+                <span>↪</span> Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="top-header">
+
+            <div>
+                <p class="breadcrumb">Pages / My Profile</p>
+                <h1>My Profile</h1>
+                <p class="header-subtitle">
+                    Manage your personal information and account details.
+                </p>
+            </div>
+
+            <div class="header-badge">
+                <span>●</span> My Account
+            </div>
+
+        </header>
+
+
+        <!-- Profile Banner -->
+        <section class="profile-banner">
+
+            <div class="profile-avatar" id="profileAvatar">U</div>
+
+            <div class="profile-banner-info">
+                <span class="profile-label">PERSONAL ACCOUNT</span>
+                <h2 id="profileName">Loading Profile...</h2>
+                <p id="profileEmail">Your registered email address</p>
+            </div>
+
+            <div class="profile-badge">
+                <span>✓</span> Active Account
+            </div>
+
+        </section>
+
+
+        <!-- Profile Details -->
+        <section class="profile-grid">
+
+            <!-- Personal Information -->
+            <div class="profile-card">
+
+                <div class="card-heading">
+                    <div class="card-icon personal-icon">👤</div>
+
+                    <div>
+                        <h2>Personal Information</h2>
+                        <p>Your basic personal details</p>
+                    </div>
+                </div>
+
+                <div class="profile-field">
+                    <label>Full Name</label>
+                    <div class="field-value" id="fullName">Loading...</div>
+                </div>
+
+                <div class="profile-field">
+                    <label>Email Address</label>
+                    <div class="field-value" id="emailAddress">Loading...</div>
+                </div>
+
+                <div class="profile-field">
+                    <label>Phone Number</label>
+                    <div class="field-value" id="phoneNumber">Not available</div>
+                </div>
+
+            </div>
+
+
+            <!-- Account Information -->
+            <div class="profile-card">
+
+                <div class="card-heading">
+                    <div class="card-icon account-icon">🛡️</div>
+
+                    <div>
+                        <h2>Account Information</h2>
+                        <p>Your MediReminder account details</p>
+                    </div>
+                </div>
+
+                <div class="profile-field">
+                    <label>Account Status</label>
+                    <div class="field-value">
+                        <span class="active-status">● Active</span>
+                    </div>
+                </div>
+
+                <div class="profile-field">
+                    <label>Application</label>
+                    <div class="field-value">MediReminder</div>
+                </div>
+
+                <div class="profile-field">
+                    <label>Account Type</label>
+                    <div class="field-value">User Account</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Security Information -->
+        <section class="security-card">
+
+            <div class="security-icon">🔒</div>
+
+            <div class="security-content">
+                <h2>Account Security</h2>
+                <p>
+                    Your account is protected. Never share your password
+                    or login token with anyone.
+                </p>
+            </div>
+
+            <span class="security-status">Secure</span>
+
+        </section>
+
+
+        <footer class="page-footer">
+            © 2026 MediReminder. Take care of your health 💜
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/profile.js"></script>
+
+</body>
+</html>
