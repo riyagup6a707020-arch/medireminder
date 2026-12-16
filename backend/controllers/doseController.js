@@ -1,5 +1,5 @@
 
-const Dose = require("../models/dose");
+const Dose = require("../models/Dose");
 const Medicine = require("../models/Medicine");
 
 // Generate doses for a date range
