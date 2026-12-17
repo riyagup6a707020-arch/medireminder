@@ -1,8 +1,8 @@
 
 require("dotenv").config();
-
-const express = require("express");
 const cors = require("cors");
+const express = require("express");
+
 const helmet = require("helmet");
 const rateLimit = require("express-rate-limit");
 const medicineRoutes = require("./routes/medicineRoutes");
@@ -13,11 +13,15 @@ const authRoutes = require("./routes/authRoutes");
 
 const app = express();
 
-app.use(helmet());
-
 app.use(cors({
-    origin: process.env.CLIENT_URL,
-    credentials: true
+    origin: [
+        "http://127.0.0.1:3000",
+        "http://localhost:3000",
+        "http://127.0.0.1:5500",
+        "http://localhost:5500"
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"]
 }));
 
 // IMPORTANT: JSON parser must come before routes
